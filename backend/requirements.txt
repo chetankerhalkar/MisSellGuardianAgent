@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlmodel
+langgraph
+langchain-core
+langchain-openai
+python-dotenv
+httpx
